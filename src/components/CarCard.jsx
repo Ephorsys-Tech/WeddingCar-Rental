@@ -64,8 +64,22 @@ export default function CarCard({ car, index = 0 }) {
           )}
         </div>
 
+        {/* Price Row */}
+        {car.price && (
+          <div className="mt-5 flex items-center justify-between rounded-xl bg-[#FDF9EC] border border-[#D4A017]/30 px-4 py-2.5">
+            <span className="font-serif text-xl font-bold text-[#111111]">
+              {car.price}
+            </span>
+            {car.priceNote && (
+              <span className="text-xs font-medium text-[#777777]">
+                {car.priceNote}
+              </span>
+            )}
+          </div>
+        )}
+
         {/* Footer */}
-        <div className="mt-6 pt-4 border-t border-[#E8E3D5] flex items-center justify-between gap-3">
+        <div className="mt-4 pt-4 border-t border-[#E8E3D5] flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 text-xs sm:text-sm font-medium text-[#111111]">
             <Users className="h-4 w-4 text-[#D4A017]" />
             <span>{car.passengers} Passengers</span>

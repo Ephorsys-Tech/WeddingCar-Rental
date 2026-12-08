@@ -42,7 +42,7 @@ export default function CarsGallerySection() {
             {selectedCategory !== 'All Cars' ? ` in ${selectedCategory}` : ''}
           </span>
           <span className="hidden sm:inline text-[#B8860B] font-medium">
-            Tap “Book Now” on any car to reserve directly via WhatsApp
+            Bhubaneswar (2 km) Price • Tap “Book Now” to book on WhatsApp
           </span>
         </div>
 
