@@ -5,6 +5,7 @@ import audiBaraatImg from '../assets/cars/audi-baraat.jpg';
 import audiQ7Img from '../assets/cars/audi-q7.jpg';
 import mercedesSedanImg from '../assets/cars/mercedes-sedan.jpg';
 import audiA5CabrioletImg from '../assets/cars/audi-a5-cabriolet.jpg';
+import audiA4SunsetImg from '../assets/cars/audi-a4-sunset.jpg';
 import vintageRoyalImg from '../assets/cars/vintage-royal.jpg';
 import defenderImg from '../assets/cars/defender.jpg';
 import hyundaiVernaImg from '../assets/cars/hyundai-verna.jpg';
@@ -24,6 +25,20 @@ export const CAR_CATEGORIES = [
 ];
 
 export const CARS = [
+  {
+    id: 'audi-a4-new-look',
+    name: 'Audi A4 New Look',
+    category: 'Luxury Sedans',
+    passengers: 4,
+    price: '₹22,000',
+    priceNote: 'Bhubaneswar • 2 km',
+    featured: true,
+    image: audiA4SunsetImg,
+    imagePosition: 'center',
+    description:
+      'Signature pearl-white Audi A4 New Look adorned with vibrant orchid and marigold garlands—our flagship wedding arrival favorite.',
+    highlights: ['Orchid & Rose Garland', 'Signature Look'],
+  },
   {
     id: 'jaguar-xf',
     name: 'Jaguar XF',
@@ -124,7 +139,7 @@ export const CARS = [
     name: 'Audi Q7 Luxury SUV',
     category: 'SUVs',
     passengers: 6,
-    price: 'On Request',
+    price: '₹45,000',
     priceNote: 'Bhubaneswar • 2 km',
     featured: false,
     image: audiQ7Img,
@@ -138,7 +153,7 @@ export const CARS = [
     name: 'BMW X1 Wedding Edition',
     category: 'SUVs',
     passengers: 4,
-    price: 'On Request',
+    price: '₹25,000',
     priceNote: 'Bhubaneswar • 2 km',
     featured: false,
     image: bmwX1Img,
@@ -180,7 +195,7 @@ export const CARS = [
     name: 'Audi Q3 Wedding Edition',
     category: 'SUVs',
     passengers: 4,
-    price: 'On Request',
+    price: '₹20,000',
     priceNote: 'Bhubaneswar • 2 km',
     featured: false,
     image: audiQ3Img,

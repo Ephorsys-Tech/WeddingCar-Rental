@@ -7,7 +7,11 @@ export default function CarsGallerySection() {
 
   const filteredCars = useMemo(() => {
     if (selectedCategory === 'All Cars') return CARS;
-    return CARS.filter((car) => car.category === selectedCategory);
+    const signatureFirst = CARS.find((car) => car.id === 'audi-a4-new-look');
+    const categoryCars = CARS.filter(
+      (car) => car.category === selectedCategory && car.id !== 'audi-a4-new-look'
+    );
+    return signatureFirst ? [signatureFirst, ...categoryCars] : categoryCars;
   }, [selectedCategory]);
 
   return (
