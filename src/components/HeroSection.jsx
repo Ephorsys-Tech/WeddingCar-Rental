@@ -13,6 +13,8 @@ export default function HeroSection() {
         <img
           src={heroCarImg}
           alt="Decorated luxury Audi wedding car at sunset"
+          fetchPriority="high"
+          decoding="async"
           className="h-full w-full object-cover object-center opacity-60"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#111111] via-[#111111]/80 to-[#111111]/35" />

@@ -17,6 +17,8 @@ export default function BrandStorySection() {
               <img
                 src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=85"
                 alt="White luxury wedding car"
+                loading="lazy"
+                decoding="async"
                 className="h-[380px] sm:h-[460px] w-full object-cover"
               />
             </div>

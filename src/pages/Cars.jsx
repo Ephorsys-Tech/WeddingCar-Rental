@@ -9,7 +9,6 @@ export default function Cars() {
         eyebrow="The Luxury Collection"
         title="Explore Our Luxury Wedding Cars"
         subtitle="Select from our immaculate fleet of flagship sedans, prestigious Rolls-Royce and Bentley models, vintage classics, and commanding SUVs—all chauffeur-driven."
-        image="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1600&q=85"
       />
       <CarsGallerySection />
       <CTASection

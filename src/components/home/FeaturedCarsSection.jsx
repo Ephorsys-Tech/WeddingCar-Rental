@@ -13,7 +13,7 @@ export default function FeaturedCarsSection() {
         <SectionHeading
           eyebrow="Our Signature Fleet"
           title="Featured Luxury Wedding Cars"
-          subtitle="From iconic Rolls-Royce limousines to pearl-white bridal sedans, every vehicle is tailored for grand entrances and timeless portraits."
+          subtitle="From flagship Audi, BMW, and Jaguar sedans to Land Rover SUVs and vintage open cars, every vehicle is tailored for grand wedding entrances."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">

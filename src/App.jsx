@@ -1,14 +1,28 @@
-import { useEffect } from 'react';
+import { useEffect, lazy, Suspense } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import { WhatsAppFloatingButton } from './components/WhatsAppButton';
-import Home from './pages/Home';
-import About from './pages/About';
-import Cars from './pages/Cars';
-import Services from './pages/Services';
-import Contact from './pages/Contact';
+
+const Home = lazy(() => import('./pages/Home'));
+const About = lazy(() => import('./pages/About'));
+const Cars = lazy(() => import('./pages/Cars'));
+const Services = lazy(() => import('./pages/Services'));
+const Contact = lazy(() => import('./pages/Contact'));
+
+function PageLoader() {
+  return (
+    <div className="flex min-h-[60vh] items-center justify-center bg-[#FAFAF7]">
+      <div className="flex flex-col items-center gap-3">
+        <div className="h-10 w-10 animate-spin rounded-full border-2 border-[#E8E3D5] border-t-[#D4A017]" />
+        <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#B8860B]">
+          Loading...
+        </span>
+      </div>
+    </div>
+  );
+}
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -40,8 +54,9 @@ export default function App() {
       <Navbar />
 
       <main className="flex-1 pt-20">
-        <AnimatePresence mode="wait">
-          <Routes location={location} key={location.pathname}>
+        <Suspense fallback={<PageLoader />}>
+          <AnimatePresence mode="wait">
+            <Routes location={location} key={location.pathname}>
             <Route
               path="/"
               element={
@@ -83,7 +98,8 @@ export default function App() {
               }
             />
           </Routes>
-        </AnimatePresence>
+          </AnimatePresence>
+        </Suspense>
       </main>
 
       <Footer />

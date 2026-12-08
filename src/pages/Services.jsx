@@ -9,7 +9,6 @@ export default function Services() {
         eyebrow="Tailored Hospitality"
         title="Our Wedding Transportation Services"
         subtitle="From red-carpet bridal arrivals to coordinated VIP guest transfers, every journey is crafted with precision and grace."
-        image="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1600&q=85"
       />
       <ServicesGridSection />
       <CTASection

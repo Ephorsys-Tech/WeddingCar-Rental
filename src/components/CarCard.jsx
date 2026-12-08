@@ -16,19 +16,21 @@ export default function CarCard({ car, index = 0 }) {
       className="group flex flex-col overflow-hidden rounded-2xl bg-white luxury-card-border shadow-sm transition-all duration-300 hover:shadow-luxury hover:-translate-y-1"
     >
       {/* Image */}
-      <div className="relative h-60 sm:h-64 w-full overflow-hidden bg-[#1C1C1C]">
+      <div className="relative h-72 sm:h-80 w-full overflow-hidden bg-[#1C1C1C]">
         <img
           src={car.image}
           alt={car.name}
           loading="lazy"
+          decoding="async"
+          style={{ objectPosition: car.imagePosition || 'center' }}
           onError={(e) => {
             if (e.currentTarget.src !== FALLBACK_CAR_IMG) {
               e.currentTarget.src = FALLBACK_CAR_IMG;
             }
           }}
-          className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+          className="h-full w-full object-cover contrast-[1.04] saturate-[1.06] brightness-[1.02] transition-transform duration-700 group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
         <span className="absolute top-4 left-4 rounded-full bg-[#111111]/85 border border-[#D4A017]/50 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#F3E5AB] backdrop-blur-sm">
           {car.category}
         </span>

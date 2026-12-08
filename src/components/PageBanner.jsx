@@ -1,6 +1,12 @@
 import { motion } from 'framer-motion';
+import defaultBannerImg from '../assets/cars/audi-a4-sunset.jpg';
 
-export default function PageBanner({ eyebrow, title, subtitle, image }) {
+export default function PageBanner({
+  eyebrow,
+  title,
+  subtitle,
+  image = defaultBannerImg,
+}) {
   return (
     <section className="relative bg-[#111111] text-white py-20 sm:py-24 overflow-hidden">
       {image && (
@@ -8,9 +14,9 @@ export default function PageBanner({ eyebrow, title, subtitle, image }) {
           <img
             src={image}
             alt={title}
-            className="h-full w-full object-cover object-center opacity-35"
+            className="h-full w-full object-cover object-center opacity-75"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#111111]/80 via-[#111111]/75 to-[#111111]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#111111]/55 via-[#111111]/45 to-[#111111]/75" />
         </div>
       )}
 

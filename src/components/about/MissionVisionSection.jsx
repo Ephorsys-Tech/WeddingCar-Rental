@@ -37,6 +37,8 @@ export default function MissionVisionSection() {
             <img
               src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85"
               alt="Bride and groom wedding celebration"
+              loading="lazy"
+              decoding="async"
               className="h-[380px] sm:h-[440px] w-full object-cover"
             />
           </div>

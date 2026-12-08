@@ -5,23 +5,23 @@ import SectionHeading from '../SectionHeading';
 const WHY_CHOOSE_US = [
   {
     icon: ShieldCheck,
-    title: 'White-Glove Chauffeurs',
-    desc: 'Formally attired, background-verified chauffeurs trained in wedding etiquette and red-carpet timing.',
+    title: 'Experienced Drivers',
+    desc: 'Polite, experienced drivers who know local wedding routes and ensure a smooth, comfortable ride.',
   },
   {
     icon: Sparkles,
-    title: 'Showroom Perfection',
-    desc: 'Every vehicle is hand-detailed, sanitized, and adorned with bespoke ribbons or fresh floral accents.',
+    title: 'Clean & Decorated Cars',
+    desc: 'Well-maintained, spotless vehicles styled with fresh flowers and matching ribbons for your wedding theme.',
   },
   {
     icon: Clock,
-    title: 'Guaranteed Punctuality',
-    desc: 'Our chauffeurs arrive 30 minutes ahead of schedule so your ceremony timeline stays completely stress-free.',
+    title: 'On-Time Pickup',
+    desc: 'Reliable and punctual service so your baraat, bridal entry, and venue transfers stay right on schedule.',
   },
   {
     icon: Award,
-    title: 'Curated Luxury Fleet',
-    desc: 'Handpicked Rolls-Royce, Mercedes-Benz, Bentley, Range Rover, and restored vintage classics.',
+    title: 'Wide Luxury Fleet',
+    desc: 'Choose from Audi, BMW, Mercedes, Jaguar, Land Rover Defender, Fortuner Legender, and classic vintage cars.',
   },
 ];
 

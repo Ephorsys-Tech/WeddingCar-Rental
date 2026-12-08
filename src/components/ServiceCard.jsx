@@ -38,6 +38,7 @@ export default function ServiceCard({ service, index = 0, detailed = false }) {
           src={service.image}
           alt={service.title}
           loading="lazy"
+          decoding="async"
           onError={(e) => {
             if (e.currentTarget.src !== FALLBACK_SERVICE_IMG) {
               e.currentTarget.src = FALLBACK_SERVICE_IMG;
