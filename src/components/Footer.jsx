@@ -44,10 +44,10 @@ export default function Footer() {
                 <WhatsAppIcon className="h-4 w-4" />
               </a>
               <a
-                href="https://instagram.com"
+                href={BUSINESS_CONTACT.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram"
+                aria-label="Instagram @wedding_car_rental__"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-[#D4A017]/40 text-[#D4A017] transition-colors hover:bg-[#D4A017] hover:text-[#111111]"
               >
                 <Instagram className="h-4 w-4" />
@@ -146,11 +146,19 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+          <p className="text-neutral-400">
+            Developed by{' '}
+            <a
+              href="https://www.ephorsys.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#D4A017] hover:underline"
+            >
+              Ephorsys Private Ltd
+            </a>
+          </p>
           <p>
             © {year} {BUSINESS_CONTACT.brandName}. All rights reserved.
-          </p>
-          <p className="text-[#D4A017]/80">
-            Crafted for Luxury Weddings & Unforgettable Arrivals
           </p>
         </div>
       </div>

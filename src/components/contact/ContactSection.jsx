@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Navigation } from 'lucide-react';
 import ContactForm from '../ContactForm';
 import { BUSINESS_CONTACT, getWhatsAppBookingUrl } from '../../utils/whatsapp';
 import WhatsAppIcon from '../WhatsAppIcon';
@@ -24,6 +24,8 @@ const CONTACT_CARDS = [
     value: BUSINESS_CONTACT.address,
     href: null,
     note: 'Private fleet viewings by appointment',
+    actionLabel: 'Get Directions',
+    actionHref: BUSINESS_CONTACT.directionsUrl,
   },
   {
     icon: Clock,
@@ -91,6 +93,17 @@ export default function ContactSection() {
                         </p>
                       )}
                       <p className="mt-1 text-xs text-[#777777]">{card.note}</p>
+                      {card.actionHref && (
+                        <a
+                          href={card.actionHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-[#D4A017] bg-[#FDF9EC] px-4 py-1.5 text-xs font-semibold text-[#B8860B] transition-colors hover:bg-[#D4A017] hover:text-[#111111]"
+                        >
+                          <Navigation className="h-3.5 w-3.5" />
+                          <span>{card.actionLabel}</span>
+                        </a>
+                      )}
                     </div>
                   </div>
                 );
@@ -107,6 +120,3 @@ export default function ContactSection() {
     </section>
   );
 }
-
-
-//hello
